@@ -15,8 +15,10 @@ The Prediction System can be able to repair the real-world sensor defects across
 
 3. For Executing the modules use the command python -m folder.programname use this for all modules
    ex - python -m src.ingest
+   
    Run the end-to-end data, feature, classical ML, and scratch-LSTM pipeline:
    python -m src.evaluate
+   
    Launch the interactive dashboard using this command - streamlit run dashboard/app.py
 
    Run the tests using this command - pytest -v
