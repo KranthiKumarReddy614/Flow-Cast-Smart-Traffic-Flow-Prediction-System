@@ -1,0 +1,10 @@
+{
+  "best_volume_model": "XGBoost",
+  "best_volume_test_rmse": 60.68899248293508,
+  "best_congestion_macro_f1": 0.758196380166691,
+  "accident_risk_roc_auc": 0.6419210484854323,
+  "feature_count": 41,
+  "train_rows": 122837,
+  "val_rows": 26327,
+  "test_rows": 26312
+}
