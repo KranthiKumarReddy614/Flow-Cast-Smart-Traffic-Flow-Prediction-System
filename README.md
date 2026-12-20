@@ -9,8 +9,8 @@ The Prediction System can be able to repair the real-world sensor defects across
    - `calendar_events.csv`
 2. Create a virtual environment and install dependencies:
    python -m venv .venv
-   # Windows PowerShell: .venv\Scripts\Activate.ps1
-   # macOS/Linux: source .venv/bin/activate
+   #Windows PowerShell: .venv\Scripts\Activate.ps1
+   #macOS/Linux: source .venv/bin/activate
    pip install -r requirements.txt
 
 3. For Executing the modules use the command python -m folder.programname use this for all modules
