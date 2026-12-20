@@ -1,0 +1,5 @@
+{
+  "classical_best_volume_rmse": 60.68899248293508,
+  "dl_scratch_lstm_rmse": 290.21243566136167,
+  "dl_beats_classical": false
+}

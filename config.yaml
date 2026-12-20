@@ -1,0 +1,36 @@
+project:
+  name: FlowCast
+  version: "1.0"
+  seed: 42
+
+paths:
+  raw_dir: data/raw
+  interim_dir: data/interim
+  processed_dir: data/processed
+  models_dir: models
+  reports_dir: reports
+  figures_dir: reports/figures
+
+files:
+  traffic: traffic_sensor_log.csv
+  weather: weather_observations.csv
+  calendar: calendar_events.csv
+  processed_dataset: flowcast_analysis_ready.parquet
+
+split:
+  train_frac: 0.70
+  val_frac: 0.15
+  test_frac: 0.15
+
+features:
+  lags: [1, 2, 48]
+  rolling_windows: [4, 8]
+  sequence_length: 12
+
+training:
+  lr_scratch_epochs: 400
+  lr_scratch_lr: 0.05
+  dl_epochs: 12
+  dl_batch_size: 256
+  dl_hidden_size: 64
+  dl_lr: 0.001
